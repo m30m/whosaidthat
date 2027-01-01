@@ -52,3 +52,7 @@ The questions are the `QUESTIONS` list at the top of `public/play.js`. Changes t
 | `NO_OPEN=1 npm start` | Do not open the browser |
 
 `npm test` checks the game rules.
+
+## License
+
+[MIT](LICENSE)
