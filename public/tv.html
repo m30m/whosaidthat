@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who said that? TV</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💬</text></svg>">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/tv.js"></script>
+</head>
+<body class="tv" data-phase="lobby">
+<header id="head"></header>
+<p id="timer" role="timer" aria-label="Seconds left" hidden></p>
+<main id="main"></main>
+<section id="people" aria-label="Players"><p id="status" role="status"></p><ul id="roster"></ul></section>
+<footer id="controls"></footer>
+<dialog id="player"></dialog>
+<p id="offline" hidden>Lost the game server. Is it still running in the terminal?</p>
+</body>
+</html>
